@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": 5,
+  "libraryVersion": 6,
   "libraryName": "Past Forward",
   "lastUpdated": "2026-12-30",
   "stories": [
@@ -15,7 +15,7 @@
     },
     {
       "id": "malcolm-mclean-shipping-container",
-      "version": 2,
+      "version": 3,
       "title": "The Metal Box That Changed the World",
       "category": "Global Trade",
       "readingTime": 4,
