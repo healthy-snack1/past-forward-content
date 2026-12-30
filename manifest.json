@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": 1,
+  "libraryVersion": 2,
   "libraryName": "Past Forward",
   "lastUpdated": "2026-12-29",
   "stories": [
@@ -12,6 +12,15 @@
       "readingTime": 4,
       "publicationDate": "2026-12-29",
       "file": "stories/henry-ford-five-dollar-day.json"
+    },
+    {
+      "id": "malcolm-mclean-shipping-container",
+      "version": 1,
+      "title": "The Metal Box That Changed the World",
+      "category": "Global Trade",
+      "readingTime": 4,
+      "publicationDate": "2026-12-29",
+      "file": "stories/malcolm-mclean-shipping-container.json"
     }
   ]
 }
