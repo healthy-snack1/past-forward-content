@@ -1,8 +1,9 @@
+
 {
   "schemaVersion": 1,
-  "libraryVersion": 7,
+  "libraryVersion": 8,
   "libraryName": "Past Forward",
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-30T20:45:00Z",
   "stories": [
     {
       "id": "henry-ford-five-dollar-day",
@@ -15,7 +16,7 @@
     },
     {
       "id": "malcolm-mclean-shipping-container",
-      "version": 4,
+      "version": 5,
       "title": "The Metal Box That Changed the World",
       "category": "Global Trade",
       "readingTime": 4,
