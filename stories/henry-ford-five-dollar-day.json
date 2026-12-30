@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "henry-ford-five-dollar-day",
+  "version": 1,
+  "title": "The $5 Decision That Changed American Industry",
+  "subtitle": "Why Henry Ford dramatically increased his workers’ wages in 1914.",
+  "category": "Business",
+  "tags": [
+    "Henry Ford",
+    "Manufacturing",
+    "Automotive",
+    "Leadership",
+    "Strategy",
+    "Employee Retention",
+    "American History"
+  ],
+  "readingTime": 4,
+  "historicalPeriod": "1913–1914",
+  "publicationDate": "2026-12-29",
+  "coverImage": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "introduction": "In January 1914, Henry Ford announced a compensation program that shocked American industry. Eligible workers could earn five dollars for an eight-hour working day. At a time when many manufacturers were focused on reducing labor costs, Ford took a dramatically different approach.",
+  "sections": [
+    {
+      "heading": "The Problem Behind the Success",
+      "paragraphs": [
+        "Ford's moving assembly line transformed automobile manufacturing. Production became faster and more efficient, but the repetitive nature of the work created serious challenges.",
+        "Employee turnover was exceptionally high. Workers frequently left, forcing the company to recruit and train replacements. These disruptions created costs that were not immediately visible on a wage statement."
+      ]
+    },
+    {
+      "heading": "An Unexpected Decision",
+      "paragraphs": [
+        "Instead of treating labor as an expense that needed to be minimized, Ford recognized that workforce stability could contribute to the company's overall performance.",
+        "The five-dollar-day program combined regular wages with a conditional profit-sharing payment. Not every employee immediately qualified, and eligibility was subject to company requirements."
+      ]
+    },
+    {
+      "heading": "The Economics of Paying More",
+      "paragraphs": [
+        "Higher compensation made employment at Ford more attractive. The company could benefit from a more stable workforce and reduce the disruption associated with constant employee turnover.",
+        "The decision illustrates an important business principle: reducing one individual cost does not necessarily improve the profitability of the entire organization."
+      ]
+    },
+    {
+      "heading": "The Bigger Picture",
+      "paragraphs": [
+        "Ford's compensation policy attracted widespread public attention and influenced discussions about industrial wages.",
+        "The program also had a controversial side. Ford's Sociological Department investigated aspects of employees' personal lives as part of determining eligibility for profit-sharing payments."
+      ]
+    },
+    {
+      "heading": "A Lesson for Modern Business",
+      "paragraphs": [
+        "Business leaders frequently face decisions where immediate savings compete with long-term value.",
+        "Employee retention, supplier reliability, product quality and customer relationships can all justify investments that initially appear more expensive."
+      ]
+    }
+  ],
+  "keyLesson": "The cheapest decision is not always the most profitable decision. Evaluate costs in the context of the entire system, rather than focusing only on the immediate expense.",
+  "foodForThought": "What expense in your business or personal life might actually be an investment that produces greater long-term value?",
+  "sources": [
+    {
+      "title": "The Henry Ford",
+      "publisher": "The Henry Ford Museum",
+      "url": "https://www.thehenryford.org/"
+    },
+    {
+      "title": "Ford Motor Company",
+      "publisher": "Ford Motor Company",
+      "url": "https://corporate.ford.com/"
+    },
+    {
+      "title": "My Life and Work",
+      "author": "Henry Ford and Samuel Crowther",
+      "year": 1922
+    }
+  ]
+}
