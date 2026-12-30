@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": 4,
+  "libraryVersion": 5,
   "libraryName": "Past Forward",
   "lastUpdated": "2026-12-30",
   "stories": [
@@ -48,6 +48,15 @@
       "readingTime": 4,
       "publicationDate": "2027-01-01",
       "file": "stories/toyota-production-system.json"
+    },
+    {
+      "id": "netflix-business-reinvention",
+      "version": 1,
+      "title": "Netflix: The Business That Reinvented Itself",
+      "category": "Business",
+      "readingTime": 4,
+      "publicationDate": "2026-12-30",
+      "file": "stories/netflix-business-reinvention.json"
     }
   ]
 }
