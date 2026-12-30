@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": 3,
+  "libraryVersion": 4,
   "libraryName": "Past Forward",
   "lastUpdated": "2026-12-30",
   "stories": [
@@ -21,6 +21,33 @@
       "readingTime": 4,
       "publicationDate": "2026-12-29",
       "file": "stories/malcolm-mclean-shipping-container.json"
+    },
+    {
+      "id": "kodak-rise-and-fall",
+      "version": 1,
+      "title": "The Rise and Fall of Kodak",
+      "category": "Business",
+      "readingTime": 4,
+      "publicationDate": "2026-12-30",
+      "file": "stories/kodak-rise-and-fall.json"
+    },
+    {
+      "id": "louisiana-purchase",
+      "version": 1,
+      "title": "The Louisiana Purchase",
+      "category": "History",
+      "readingTime": 4,
+      "publicationDate": "2026-12-31",
+      "file": "stories/louisiana-purchase.json"
+    },
+    {
+      "id": "toyota-production-system",
+      "version": 1,
+      "title": "The Toyota Production System",
+      "category": "Innovation",
+      "readingTime": 4,
+      "publicationDate": "2027-01-01",
+      "file": "stories/toyota-production-system.json"
     }
   ]
 }
