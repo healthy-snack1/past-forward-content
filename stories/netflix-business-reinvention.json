@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "netflix-business-reinvention",
+  "version": 1,
+  "title": "Netflix: The Business That Reinvented Itself",
+  "subtitle": "How a DVD rental company transformed itself before its original business model became obsolete.",
+  "category": "Business",
+  "tags": [
+    "Netflix",
+    "Business Strategy",
+    "Innovation",
+    "Leadership",
+    "Technology",
+    "Disruption",
+    "Adaptability"
+  ],
+  "readingTime": 4,
+  "historicalPeriod": "1997–2013",
+  "publicationDate": "2026-12-30",
+  "coverImage": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "introduction": "When Netflix was founded in 1997, watching a movie at home often meant visiting a video rental store. Netflix introduced a different approach by allowing customers to order DVDs online and receive them through the mail. But its most consequential decision came when it began moving beyond the very business model that had made it successful.",
+  "sections": [
+    {
+      "heading": "A Different Way to Rent Movies",
+      "paragraphs": [
+        "Reed Hastings and Marc Randolph founded Netflix in 1997. The company began offering DVD rentals through an online service in 1998, removing the need for customers to visit a physical rental store.",
+        "Netflix later introduced a subscription model that offered greater convenience and eliminated traditional late fees. Its business was built around improving the customer experience rather than simply operating another rental store."
+      ]
+    },
+    {
+      "heading": "Recognizing a Changing Market",
+      "paragraphs": [
+        "As internet connections became faster and digital technology improved, delivering entertainment through physical discs was no longer the only practical option.",
+        "Netflix recognized that streaming could eventually offer customers a more convenient experience. However, pursuing that opportunity meant investing in a service that could ultimately replace its existing DVD rental business."
+      ]
+    },
+    {
+      "heading": "The Transition to Streaming",
+      "paragraphs": [
+        "In 2007, Netflix introduced streaming alongside its DVD-by-mail service. Customers could begin watching selected movies and television programs directly over the internet.",
+        "Rather than abandoning its established business immediately, Netflix operated both services while developing its streaming capabilities and expanding its digital content library."
+      ]
+    },
+    {
+      "heading": "The Cost of Getting It Wrong",
+      "paragraphs": [
+        "The transition was not without mistakes. In 2011, Netflix announced pricing changes and a plan to separate its DVD rental operation under the name Qwikster.",
+        "The announcement generated significant customer backlash. Netflix abandoned the Qwikster plan, demonstrating that even a strategically sensible transformation can fail when its execution overlooks customer expectations."
+      ]
+    },
+    {
+      "heading": "Beyond Content Distribution",
+      "paragraphs": [
+        "Netflix subsequently expanded into original programming. The 2013 release of House of Cards became an important milestone in its development as a producer and distributor of entertainment.",
+        "This represented another evolution in its business model. Instead of relying entirely on content licensed from other companies, Netflix increasingly invested in programming that could distinguish its service from competitors."
+      ]
+    },
+    {
+      "heading": "A Lesson for Modern Business",
+      "paragraphs": [
+        "Netflix illustrates the importance of distinguishing between the product a company currently sells and the underlying need it serves.",
+        "Its customers wanted convenient access to entertainment. DVDs were one way of satisfying that need, but they were not the only way. Recognizing that distinction allowed Netflix to pursue new opportunities even when they threatened its established source of revenue."
+      ]
+    }
+  ],
+  "keyLesson": "A successful business must be willing to challenge its own business model before someone else does. Focus on the underlying needs of your customers rather than becoming permanently attached to the products or methods that currently generate revenue.",
+  "foodForThought": "If you were starting your business today without any existing equipment, processes or customers, would you build it the same way? What does your answer reveal about the changes you should consider making now?",
+  "sources": [
+    {
+      "title": "Netflix Company Information",
+      "publisher": "Netflix",
+      "url": "https://about.netflix.com/"
+    },
+    {
+      "title": "That Will Never Work: The Birth of Netflix and the Amazing Life of an Idea",
+      "author": "Marc Randolph",
+      "year": 2019
+    },
+    {
+      "title": "Netflix Investor Relations",
+      "publisher": "Netflix",
+      "url": "https://ir.netflix.net/"
+    }
+  ]
+}
