@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota-production-system",
+  "version": 1,
+  "title": "The Toyota Production System",
+  "subtitle": "How resource constraints inspired a manufacturing philosophy that transformed global industry.",
+  "category": "Innovation",
+  "tags": [
+    "Toyota",
+    "Taiichi Ohno",
+    "Manufacturing",
+    "Lean Manufacturing",
+    "Continuous Improvement",
+    "Leadership",
+    "Efficiency",
+    "Japan",
+    "Business Strategy"
+  ],
+  "readingTime": 4,
+  "historicalPeriod": "1940s–1980s",
+  "publicationDate": "2027-01-01",
+  "coverImage": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "introduction": "Following the Second World War, Toyota faced a difficult challenge. It needed to compete with enormous American automobile manufacturers while operating with fewer resources, limited capital and a much smaller domestic market. Rather than simply copying its competitors, Toyota developed a different approach to manufacturing.",
+  "sections": [
+    {
+      "heading": "The Challenge of Limited Resources",
+      "paragraphs": [
+        "American automobile manufacturers benefited from economies of scale, producing large quantities of standardized vehicles. Toyota faced a different environment in which demand was smaller and customers required greater product variety.",
+        "Producing large quantities of vehicles and components before they were needed would tie up valuable capital and create unnecessary inventory. Toyota needed a system that could respond more efficiently to actual demand."
+      ]
+    },
+    {
+      "heading": "Rethinking Manufacturing",
+      "paragraphs": [
+        "Taiichi Ohno, alongside other Toyota engineers and leaders, helped develop what became known as the Toyota Production System.",
+        "Rather than treating maximum production volume as the primary objective, Toyota focused on eliminating waste, improving quality and producing what customers needed when they needed it."
+      ]
+    },
+    {
+      "heading": "Just-in-Time Production",
+      "paragraphs": [
+        "One of the central principles of the Toyota Production System is just-in-time production. Components should arrive at the appropriate stage of manufacturing in the required quantity and at the required time.",
+        "Toyota developed systems such as kanban to communicate demand between production processes. These methods helped reduce unnecessary inventory and make operational problems more visible.",
+        "The objective was not simply to eliminate inventory, but to create a reliable production system capable of responding to demand."
+      ]
+    },
+    {
+      "heading": "Building Quality Into the Process",
+      "paragraphs": [
+        "Another central principle is jidoka, which emphasizes detecting abnormalities and stopping production when problems occur rather than allowing defects to continue through the manufacturing process.",
+        "This approach encourages employees to identify problems and address their underlying causes. A temporary interruption can prevent much larger quality problems later.",
+        "Combined with continuous improvement, these principles helped Toyota develop a culture in which employees contributed to improving the production process."
+      ]
+    },
+    {
+      "heading": "From Japanese Factories to Global Industry",
+      "paragraphs": [
+        "As Toyota became increasingly competitive internationally, manufacturers around the world began studying its production methods.",
+        "The Toyota Production System became a major foundation for what is now commonly called lean manufacturing. Its principles have influenced industries ranging from automotive manufacturing to healthcare and logistics.",
+        "However, successfully adopting these principles requires more than copying individual tools. It requires developing reliable processes, supporting employees and committing to continuous improvement."
+      ]
+    },
+    {
+      "heading": "A Lesson for Modern Business",
+      "paragraphs": [
+        "Toyota demonstrated that resource limitations can encourage innovation rather than simply restrict growth.",
+        "Instead of attempting to outperform competitors using the same methods, businesses can examine whether an entirely different operating model would create greater value.",
+        "Continuous improvement also reminds us that competitive advantages are often built through thousands of small improvements rather than a single revolutionary decision."
+      ]
+    }
+  ],
+  "keyLesson": "Constraints can become a source of competitive advantage when they force you to rethink established processes. Focus on eliminating waste, solving underlying problems and making continuous improvements rather than simply increasing output.",
+  "foodForThought": "If your business had to achieve the same results with twenty percent fewer resources, which existing processes would you redesign instead of simply asking people to work harder?",
+  "sources": [
+    {
+      "title": "Toyota Production System",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/"
+    },
+    {
+      "title": "Toyota Production System: Beyond Large-Scale Production",
+      "author": "Taiichi Ohno",
+      "year": 1988,
+      "publisher": "Productivity Press"
+    },
+    {
+      "title": "The Machine That Changed the World",
+      "author": "James P. Womack, Daniel T. Jones and Daniel Roos",
+      "year": 1990
+    }
+  ]
+}
