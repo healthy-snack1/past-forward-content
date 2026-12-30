@@ -1,96 +1,26 @@
 {
   "schemaVersion": 1,
-  "id": "malcolm-mclean-shipping-container",
-  "version": 2,
-  "title": "The Metal Box That Changed the World",
-  "subtitle": "How Malcolm McLean transformed global commerce by rethinking the way goods moved.",
-  "category": "Global Trade",
-  "tags": [
-    "Malcolm McLean",
-    "Shipping",
-    "Logistics",
-    "Supply Chain",
-    "Innovation",
-    "Manufacturing",
-    "Globalization",
-    "Business Strategy",
-    "Transportation"
-  ],
-  "readingTime": 4,
-  "historicalPeriod": "1950s–1970s",
-  "publicationDate": "2026-12-29",
-  "coverImage": "https://raw.githubusercontent.com/healthy-snack1/past-forward-content/main/images/malcolm-mclean.jpg",
-  "imageCredit": "Past Forward — AI-generated editorial illustration",
-  "imageLicense": "Original AI-generated artwork",
-  "introduction": "One of the most transformative innovations in modern commerce was not a sophisticated machine or a scientific breakthrough. It was a standardized metal box. By changing how goods moved between trucks, ships and trains, Malcolm McLean helped reshape the economics of international trade.",
-  "sections": [
+  "libraryVersion": 3,
+  "libraryName": "Past Forward",
+  "lastUpdated": "2026-12-30",
+  "stories": [
     {
-      "heading": "The Hidden Cost of Moving Goods",
-      "paragraphs": [
-        "Before containerization became widespread, cargo was typically loaded onto ships as individual crates, barrels, sacks and packages. Each shipment required extensive manual handling.",
-        "Loading and unloading ships could take considerable time. Goods were exposed to damage, theft and delays, while expensive vessels remained idle in ports.",
-        "The problem was not necessarily the speed of the ships. It was the inefficient system surrounding them."
-      ]
+      "id": "henry-ford-five-dollar-day",
+      "version": 1,
+      "title": "The $5 Decision That Changed American Industry",
+      "category": "Business",
+      "readingTime": 4,
+      "publicationDate": "2026-12-29",
+      "file": "stories/henry-ford-five-dollar-day.json"
     },
     {
-      "heading": "A Trucking Entrepreneur Sees an Opportunity",
-      "paragraphs": [
-        "Malcolm McLean built a successful trucking business in the United States. His experience in transportation gave him a different perspective on the challenges facing the shipping industry.",
-        "Rather than improving the traditional process of loading individual packages, McLean pursued a system in which entire cargo containers could be transferred between different forms of transportation.",
-        "The idea was to move the container instead of repeatedly handling everything inside it."
-      ]
-    },
-    {
-      "heading": "The Voyage That Demonstrated the Idea",
-      "paragraphs": [
-        "On April 26, 1956, the converted tanker Ideal X departed Newark, New Jersey, carrying 58 containers on its deck toward Houston, Texas.",
-        "The voyage demonstrated the commercial potential of McLean's approach. Cargo could remain inside its container while moving between land and sea transportation.",
-        "However, proving the concept was only the beginning. The larger challenge was building an entire transportation system around it."
-      ]
-    },
-    {
-      "heading": "Building an Entire System",
-      "paragraphs": [
-        "Containerization required more than containers. Ports needed specialized cranes, ships needed suitable designs, and trucking and railway companies needed compatible equipment.",
-        "International standardization eventually made it easier for containers to move between transportation networks around the world.",
-        "McLean's contribution was not the invention of the first shipping container. It was his role in commercializing and scaling a system that made containerized transportation economically practical."
-      ]
-    },
-    {
-      "heading": "Changing the Economics of Global Trade",
-      "paragraphs": [
-        "As containerization expanded, it reduced many of the costs and delays associated with transporting manufactured goods.",
-        "Businesses gained greater flexibility in deciding where to manufacture products, purchase components and serve customers.",
-        "Containerization was one of several major forces that enabled the growth of modern global supply chains. Its benefits were accompanied by significant changes in port employment, infrastructure and industrial geography."
-      ]
-    },
-    {
-      "heading": "A Lesson for Modern Business",
-      "paragraphs": [
-        "Companies often concentrate on improving individual products, reducing material costs or increasing production speed.",
-        "But some of the largest opportunities exist between processes: transportation, communication, inventory management and coordination between suppliers and customers.",
-        "McLean's story demonstrates the value of examining an entire system rather than optimizing each individual activity in isolation."
-      ]
-    }
-  ],
-  "keyLesson": "Sometimes the greatest opportunity is not improving the product itself, but improving the system that delivers it. Look beyond individual costs and examine how the entire process creates or destroys value.",
-  "foodForThought": "What inefficient process in your industry has become so familiar that everyone accepts it as normal? What would happen if you redesigned the entire system instead of improving one small part?",
-  "sources": [
-    {
-      "title": "The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger",
-      "author": "Marc Levinson",
-      "publisher": "Princeton University Press",
-      "year": 2006
-    },
-    {
-      "title": "International Maritime Organization",
-      "publisher": "IMO",
-      "url": "https://www.imo.org/"
-    },
-    {
-      "title": "National Museum of American History",
-      "publisher": "Smithsonian Institution",
-      "url": "https://americanhistory.si.edu/"
+      "id": "malcolm-mclean-shipping-container",
+      "version": 2,
+      "title": "The Metal Box That Changed the World",
+      "category": "Global Trade",
+      "readingTime": 4,
+      "publicationDate": "2026-12-29",
+      "file": "stories/malcolm-mclean-shipping-container.json"
     }
   ]
 }
