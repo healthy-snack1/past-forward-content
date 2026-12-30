@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": 1,
+  "libraryName": "Past Forward",
+  "lastUpdated": "2026-12-29",
+  "stories": [
+    {
+      "id": "henry-ford-five-dollar-day",
+      "version": 1,
+      "title": "The $5 Decision That Changed American Industry",
+      "category": "Business",
+      "readingTime": 4,
+      "publicationDate": "2026-12-29",
+      "file": "stories/henry-ford-five-dollar-day.json"
+    }
+  ]
+}
