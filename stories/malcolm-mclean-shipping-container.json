@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "malcolm-mclean-shipping-container",
-  "version": 3,
+  "version": 4,
   "title": "The Metal Box That Changed the World",
   "subtitle": "How Malcolm McLean transformed global commerce by rethinking the way goods moved.",
   "category": "Global Trade",
@@ -19,7 +19,7 @@
   "readingTime": 4,
   "historicalPeriod": "1950s–1970s",
   "publicationDate": "2026-12-29",
-  "coverImage": "https://raw.githubusercontent.com/healthy-snack1/past-forward-content/main/images/malcolm-mclean.jpg",
+  "coverImage": "https://raw.githubusercontent.com/healthy-snack1/past-forward-content/main/images/malcolm-mclean-missing-test.jpg",
   "imageCredit": "Past Forward — AI-generated editorial illustration",
   "imageLicense": "Original AI-generated artwork",
   "introduction": "One of the most transformative innovations in modern commerce was not a sophisticated machine or a scientific breakthrough. It was a standardized metal box. By changing how goods moved between trucks, ships and trains, Malcolm McLean helped reshape the economics of international trade.",
