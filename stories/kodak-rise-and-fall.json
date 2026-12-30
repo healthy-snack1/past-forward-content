@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "kodak-rise-and-fall",
+  "version": 1,
+  "title": "The Rise and Fall of Kodak",
+  "subtitle": "How a photography giant struggled to adapt to the technology it helped invent.",
+  "category": "Business",
+  "tags": [
+    "Kodak",
+    "Photography",
+    "Innovation",
+    "Business Strategy",
+    "Disruption",
+    "Leadership",
+    "Technology"
+  ],
+  "readingTime": 4,
+  "historicalPeriod": "1888–2012",
+  "publicationDate": "2026-12-30",
+  "coverImage": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "introduction": "For much of the twentieth century, Kodak was practically synonymous with photography. Millions of people trusted its cameras and film to capture their most important memories. Yet the company that helped pioneer digital photography eventually struggled to survive the transition away from film.",
+  "sections": [
+    {
+      "heading": "Building a Photography Empire",
+      "paragraphs": [
+        "In 1888, George Eastman introduced the Kodak camera with a simple promise: You press the button, we do the rest. Photography, once a complicated activity requiring specialized knowledge, became accessible to ordinary consumers.",
+        "Kodak developed a powerful business model. Customers purchased cameras, but they also repeatedly purchased film and paid for photographic processing. These recurring purchases helped create a highly profitable business."
+      ]
+    },
+    {
+      "heading": "An Invention Ahead of Its Time",
+      "paragraphs": [
+        "In 1975, Kodak engineer Steven Sasson developed an early self-contained digital camera prototype. The device was large, slow and produced low-resolution images, but it demonstrated that photographs could be captured electronically without traditional film.",
+        "The technology presented both an opportunity and a threat. Digital photography had the potential to eliminate the recurring film purchases that supported much of Kodak's profitability."
+      ]
+    },
+    {
+      "heading": "The Difficulty of Changing a Successful Business",
+      "paragraphs": [
+        "Kodak did not simply ignore digital photography. It invested in digital imaging, developed products and participated in the emerging market.",
+        "However, replacing the economics of its traditional film business proved extremely difficult. Digital cameras faced intense competition, while consumers increasingly stored and shared photographs electronically rather than printing them."
+      ]
+    },
+    {
+      "heading": "When the Market Changes",
+      "paragraphs": [
+        "As digital photography became more affordable and convenient, demand for traditional photographic film declined. Smartphones later accelerated the transformation by making digital photography an everyday activity.",
+        "In January 2012, Eastman Kodak filed for Chapter 11 bankruptcy protection. The company emerged from bankruptcy in 2013 with a reorganized business focused more heavily on commercial imaging and printing."
+      ]
+    },
+    {
+      "heading": "A Lesson for Modern Business",
+      "paragraphs": [
+        "Kodak's experience illustrates that inventing a technology and building a sustainable business around it are two different challenges.",
+        "Established companies must continually examine whether their existing sources of profitability will remain relevant. Protecting a successful business model can become dangerous when customer behavior and technology are fundamentally changing."
+      ]
+    }
+  ],
+  "keyLesson": "Do not confuse the success of your current business model with the long-term relevance of your business. Innovation requires the willingness to rethink how you create and capture value, even when your existing approach remains profitable.",
+  "foodForThought": "If a new technology threatened your company's most profitable product tomorrow, would you embrace the opportunity or try to protect the business you already have?",
+  "sources": [
+    {
+      "title": "Kodak Company History",
+      "publisher": "Eastman Kodak Company",
+      "url": "https://www.kodak.com/"
+    },
+    {
+      "title": "The National Inventors Hall of Fame",
+      "publisher": "National Inventors Hall of Fame",
+      "url": "https://www.invent.org/"
+    },
+    {
+      "title": "Kodak and the Digital Revolution",
+      "author": "Giovanni Gavetti, Rebecca Henderson and Simona Giorgi",
+      "publisher": "Harvard Business School"
+    }
+  ]
+}
